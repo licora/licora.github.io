@@ -49,7 +49,7 @@
     },
 
      "VIKASHE62VS": {
-      "name": "Attendance Deepak ",
+      "name": "VIkas Exports ",
       "targets": [
         "vikas.mbd.co.in",
         "viskasexports.local",
@@ -61,15 +61,15 @@
 
 
     
-    "K2D5W": {
+    "KEN45654YSWW": {
       "name": "StartupHub ERP",
       "targets": [
-        "startuphub.in",
-        "erp.startuphub.in",
+        "kenway.mbd.co.in",
+        "kenway.local",
         "*.startuphub.in",
         "192.168.0.1"
       ],
-      "expires": "2027-03-01"
+      "expires": "2029-03-01"
     }
   }
 }
